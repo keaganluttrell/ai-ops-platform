@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Consultation — See What's Possible in 90 Minutes</title>
+<meta name="description" content="A $495 on-site AI consultation for Middle TN businesses. Walk away with 3 actionable opportunities — or owe nothing. Based on a real case: $200K saved, 1.5 FTE recovered.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --color-navy-900: #0a1628;
+  --color-navy-950: #07111f;
+  --color-navy-700: #244a75;
+  --color-navy-600: #2f5f96;
+  --color-gold-300: #f2d48a;
+  --color-gold-500: #d4a843;
+  --color-gold-700: #9f7625;
+  --color-neutral-200: #e8e0d4;
+  --color-neutral-400: #c7baaa;
+  --color-neutral-600: #948474;
+  --color-surface: #112240;
+  --color-surface-rgb: 17 34 64;
+  --color-bg: var(--color-navy-900);
+  --color-bg-deep: var(--color-navy-950);
+  --color-text: var(--color-neutral-200);
+  --color-text-dim: var(--color-neutral-400);
+  --color-text-muted: var(--color-neutral-600);
+  --color-accent: var(--color-gold-500);
+  --color-accent-bright: var(--color-gold-300);
+  --color-accent-dim: rgb(212 168 67 / 10%);
+  --color-accent-border: rgb(212 168 67 / 24%);
+  --color-border-subtle: rgb(30 58 95 / 74%);
+  --color-border: var(--color-navy-700);
+  --color-success: #34d399;
+  --font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-size-xs: 0.6875rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-body: 1rem;
+  --font-size-body-lg: 1.125rem;
+  --font-size-title: clamp(1.25rem, 2vw, 1.5rem);
+  --font-size-headline: clamp(2rem, 5vw, 3.5rem);
+  --line-height-display: 1.05;
+  --line-height-title: 1.2;
+  --line-height-body: 1.75;
+  --line-height-compact: 1.5;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-18: 4.5rem;
+  --space-24: 6rem;
+  --size-container: 48.75rem;
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-decelerate: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-family);
+  background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-bg-deep) 100%);
+  color: var(--color-text);
+  line-height: var(--line-height-body);
+  min-height: 100vh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgb(232 224 212 / 2.5%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(232 224 212 / 2.5%) 1px, transparent 1px);
+  background-size: 3.5rem 3.5rem;
+  mask-image: linear-gradient(to bottom, black, transparent 72%);
+  z-index: 0;
+}
+
+::selection { background: var(--color-accent-dim); color: var(--color-accent-bright); }
+
+a {
+  color: var(--color-accent-bright);
+  text-decoration: none;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  transition: color var(--duration-fast) ease;
+}
+a:hover { color: var(--color-accent); }
+
+strong { color: var(--color-accent-bright); font-weight: var(--font-weight-bold); }
+
+.container {
+  max-width: var(--size-container);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+  position: relative;
+  z-index: 1;
+}
+
+/* ── Section Labels ── */
+.section-label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-6);
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-border);
+  position: relative;
+}
+.section-label::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: var(--space-12);
+  height: 1px;
+  background: linear-gradient(90deg, var(--color-accent), transparent);
+}
+
+/* ── Hero ── */
+.hero { padding: var(--space-18) 0 var(--space-12); }
+
+.hero-eyebrow {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-4);
+}
+
+.hero h1 {
+  font-size: var(--font-size-headline);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: -0.03em;
+  line-height: var(--line-height-display);
+  color: var(--color-text);
+  margin-bottom: var(--space-5);
+}
+
+.hero-sub {
+  font-size: var(--font-size-body-lg);
+  color: var(--color-text-dim);
+  max-width: 38rem;
+  margin-bottom: var(--space-8);
+  line-height: var(--line-height-compact);
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-decelerate);
+  text-decoration: none;
+  line-height: 1;
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-navy-900);
+  border-color: var(--color-accent);
+}
+.btn-primary:hover {
+  background: var(--color-accent-bright);
+  border-color: var(--color-accent-bright);
+  color: var(--color-navy-900);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 24px rgb(212 168 67 / 25%);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-accent-bright);
+  border-color: var(--color-accent-border);
+}
+.btn-secondary:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  background: var(--color-accent-dim);
+}
+
+/* ── Sections ── */
+.pain, .case-study, .process, .outcomes, .pricing, .faq, .credibility { padding: var(--space-12) 0; }
+
+/* ── Pain Cards ── */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 6px;
+  padding: var(--space-5);
+  transition: border-color var(--duration-normal) ease;
+}
+.card:hover { border-color: var(--color-accent-border); }
+
+.card h3 {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+  letter-spacing: -0.015em;
+}
+
+.card p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-dim);
+  line-height: var(--line-height-compact);
+  margin: 0;
+}
+
+/* ── Case Study ── */
+.case-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent-border);
+  border-radius: 8px;
+  padding: var(--space-10) var(--space-8);
+  position: relative;
+  overflow: hidden;
+}
+
+.case-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+}
+
+.case-tag {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-5);
+}
+
+.case-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.case-metric {
+  text-align: center;
+  padding: var(--space-4);
+  background: rgb(var(--color-surface-rgb) / 50%);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 6px;
+}
+
+.case-metric-value {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-accent-bright);
+  line-height: 1;
+  margin-bottom: var(--space-2);
+}
+
+.case-metric-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  line-height: var(--line-height-compact);
+}
+
+.case-story {
+  font-size: var(--font-size-body);
+  color: var(--color-text-dim);
+  max-width: 40rem;
+  line-height: var(--line-height-compact);
+}
+
+.case-story strong {
+  color: var(--color-text);
+}
+
+/* ── Process Steps ── */
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.process-step {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 6px;
+  padding: var(--space-6) var(--space-5);
+  position: relative;
+}
+
+.process-step-number {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-accent);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-3);
+}
+
+.process-step h3 {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.process-step p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-dim);
+  line-height: var(--line-height-compact);
+  margin: 0;
+}
+
+/* ── Outcomes ── */
+.outcome-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.outcome {
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 6px;
+}
+
+.outcome-icon {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-3);
+  display: block;
+  color: var(--color-accent);
+}
+
+.outcome h3 {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.outcome p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: var(--line-height-compact);
+}
+
+/* ── Pricing ── */
+.price-card {
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+  padding: var(--space-10) var(--space-8);
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent-border);
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.price-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+}
+
+.price-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  margin-bottom: var(--space-2);
+}
+
+.price-amount {
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-accent-bright);
+  line-height: 1;
+  margin: var(--space-4) 0 var(--space-2);
+}
+
+.price-note {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.price-guarantee {
+  font-size: var(--font-size-body);
+  color: var(--color-success);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-6);
+  padding: var(--space-3) var(--space-4);
+  background: rgb(52 211 153 / 8%);
+  border: 1px solid rgb(52 211 153 / 20%);
+  border-radius: 4px;
+}
+
+.price-includes {
+  text-align: left;
+  margin: var(--space-6) 0;
+  padding: var(--space-5);
+  background: rgb(var(--color-surface-rgb) / 50%);
+  border-radius: 4px;
+  border: 1px solid var(--color-border-subtle);
+}
+
+.price-includes h4 {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-3);
+}
+
+.price-includes ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.price-includes li {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-dim);
+  padding: var(--space-2) 0;
+  padding-left: var(--space-5);
+  position: relative;
+  line-height: var(--line-height-compact);
+}
+
+.price-includes li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+  font-weight: var(--font-weight-bold);
+}
+
+.price-cta { margin-top: var(--space-6); }
+
+/* ── FAQ ── */
+.faq-item {
+  padding: var(--space-5) 0;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+.faq-item:last-child { border-bottom: none; }
+
+.faq-item h3 {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.faq-item p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-dim);
+  margin: 0;
+  line-height: var(--line-height-compact);
+}
+
+/* ── Credibility ── */
+.credibility-text {
+  font-size: var(--font-size-body);
+  color: var(--color-text-dim);
+  max-width: 40rem;
+  line-height: var(--line-height-compact);
+}
+
+/* ── Final CTA ── */
+.final-cta {
+  padding: var(--space-16) 0 var(--space-12);
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-size: var(--font-size-headline);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
+  margin-bottom: var(--space-4);
+  letter-spacing: -0.02em;
+}
+
+.final-cta p {
+  font-size: var(--font-size-body-lg);
+  color: var(--color-text-dim);
+  margin-bottom: var(--space-8);
+}
+
+.final-cta .hero-actions { justify-content: center; }
+
+/* ── Footer ── */
+.footer {
+  padding: var(--space-8) 0;
+  border-top: 1px solid var(--color-border-subtle);
+  text-align: center;
+}
+
+.footer p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .container { padding: 0 var(--space-4); }
+  .hero { padding: var(--space-12) 0 var(--space-8); }
+  .card-grid { grid-template-columns: 1fr; }
+  .case-metrics { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr; }
+  .outcome-grid { grid-template-columns: 1fr 1fr; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .btn { justify-content: center; }
+  .price-card { padding: var(--space-8) var(--space-5); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Hero -->
+  <section class="hero" aria-label="AI Consultation">
+    <div class="hero-eyebrow">90-Minute AI Consultation</div>
+    <h1>You already know<br>something's broken.<br><span style="color: var(--color-accent-bright);">Let's find what's possible.</span></h1>
+    <p class="hero-sub">I spend 90 minutes at your company. You get 3 specific things you can act on this quarter — or you owe nothing.</p>
+    <div class="hero-actions">
+      <a href="mailto:keaganluttrell7@gmail.com?subject=AI Consultation Request" class="btn btn-primary">Book a Conversation →</a>
+      <a href="mailto:keaganluttrell7@gmail.com" class="btn btn-secondary">keaganluttrell7@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- Pain -->
+  <section class="pain" aria-label="The Problem">
+    <p style="font-size: var(--font-size-body-lg); color: var(--color-text); margin-bottom: var(--space-2); font-weight: var(--font-weight-bold);">Sound familiar?</p>
+    <div class="section-label" style="margin-top: 0; padding-top: var(--space-4);">What We Hear</div>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Data Silos</h3>
+        <p>Your team makes decisions on gut because getting a clean picture from 6 different systems takes longer than just guessing.</p>
+      </div>
+      <div class="card">
+        <h3>SaaS Sprawl</h3>
+        <p>You're paying for 12+ tools that don't talk to each other. Your team spends more time switching tabs than doing work.</p>
+      </div>
+      <div class="card">
+        <h3>AI Hype Fatigue</h3>
+        <p>Every vendor says they do AI. Nothing sticks. You can't separate what's real from what's a slide deck.</p>
+      </div>
+      <div class="card">
+        <h3>Culture Resistance</h3>
+        <p>Your team doesn't trust AI. Leadership wants it. Nobody knows how to bridge the gap without breaking what works.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Study -->
+  <section class="case-study" aria-label="Case Study">
+    <div class="section-label">Proof</div>
+    <div class="case-card">
+      <div class="case-tag">Case Study — Hospitality Company, Middle TN</div>
+      <div class="case-metrics">
+        <div class="case-metric">
+          <div class="case-metric-value">$200K</div>
+          <div class="case-metric-label">Saved in annual subscriptions</div>
+        </div>
+        <div class="case-metric">
+          <div class="case-metric-value">1.5 FTE</div>
+          <div class="case-metric-label">Recovered from busywork</div>
+        </div>
+        <div class="case-metric">
+          <div class="case-metric-value">90 Days</div>
+          <div class="case-metric-label">Audit to execution</div>
+        </div>
+      </div>
+      <p class="case-story">They had <strong>fragmented tools, no unified data, and gut-call decisions</strong> — the same problem every growing company hits. I sat down with their team, mapped what was actually happening, and found <strong>$200K in redundant subscriptions they didn't need</strong> and <strong>1.5 full-time employees worth of soul-crushing busywork</strong> that AI could handle. Not theoretical — deployed and running in 90 days. That's what this consultation is designed to find.</p>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process" aria-label="How It Works">
+    <div class="section-label">How It Works</div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="process-step-number">Step 01</div>
+        <h3>We Talk</h3>
+        <p>90 minutes on-site. I interview 3–5 people across ops, finance, and leadership. I watch how work actually moves through your company.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step-number">Step 02</div>
+        <h3>I Find It</h3>
+        <p>Where your data lives. What tools are fighting each other. Where AI can replace busywork without breaking what works. What it's worth to fix.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step-number">Step 03</div>
+        <h3>You Decide</h3>
+        <p>3 specific opportunities you can act on this quarter. If I can't find anything worth your time, you owe nothing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcomes -->
+  <section class="outcomes" aria-label="Outcomes">
+    <div class="section-label">What Changes</div>
+    <div class="outcome-grid">
+      <div class="outcome">
+        <span class="outcome-icon">◎</span>
+        <h3>Clarity</h3>
+        <p>Data-based decisions instead of gut calls.</p>
+      </div>
+      <div class="outcome">
+        <span class="outcome-icon">◎</span>
+        <h3>Efficiency</h3>
+        <p>Less tool sprawl. Less shoulder taps. Higher throughput. Higher valuation.</p>
+      </div>
+      <div class="outcome">
+        <span class="outcome-icon">◎</span>
+        <h3>Culture</h3>
+        <p>AI adoption on your terms. Human-first. Your team's pace.</p>
+      </div>
+      <div class="outcome">
+        <span class="outcome-icon">◎</span>
+        <h3>Governance</h3>
+        <p>Use AI ethically. Set policy. Stay in control.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" aria-label="Investment">
+    <div class="section-label">Investment</div>
+    <div class="price-card">
+      <p class="price-label">90-Minute AI Consultation</p>
+      <div class="price-amount">$495</div>
+      <p class="price-note">covers my time and travel within Middle TN</p>
+      <p class="price-guarantee">If I can't find opportunities worth your time — you owe nothing.</p>
+      <div class="price-includes">
+        <h4>What You Get</h4>
+        <ul>
+          <li>90-minute on-site consultation</li>
+          <li>Interviews with 3–5 key people</li>
+          <li>3 actionable opportunities you can execute this quarter</li>
+          <li>Written summary you can share with your team or board</li>
+        </ul>
+      </div>
+      <div class="price-cta">
+        <a href="mailto:keaganluttrell7@gmail.com?subject=AI Consultation Request" class="btn btn-primary">Start a Conversation →</a>
+        <p style="margin-top: var(--space-3); font-size: var(--font-size-sm); color: var(--color-text-muted);">Or email <a href="mailto:keaganluttrell7@gmail.com">keaganluttrell7@gmail.com</a> — I respond within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" aria-label="Questions">
+    <div class="section-label">Questions</div>
+    <div class="faq-item">
+      <h3>Who is this for?</h3>
+      <p>Businesses doing $5M–$50M with 20–500 employees. Operations-heavy — logistics, healthcare services, manufacturing, hospitality. Companies prepping for a sale. Owners and COOs who know something's broken but are too deep in it to see the whole picture.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is this just a sales pitch for a bigger engagement?</h3>
+      <p>No. The consultation is the real work. I'm there to learn your business, find what's possible, and earn your trust. If there's a fit for deeper work, we talk about it like adults. If not, you still walk away with actionable insights — which is worth way more than $495.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What if you don't find anything useful?</h3>
+      <p>Then you don't pay. Simple. I've never had that happen, but the guarantee stands. The risk is on me.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Why $495?</h3>
+      <p>It's enough that you'll take it seriously and carve out the time. It covers my travel to you and operational expenses.  I help you identify opportunities to improve and you can either hire my services or someone else when you are ready to take action. </p>
+    </div>
+    <div class="faq-item">
+      <h3>Do you work with companies outside Middle TN?</h3>
+      <p>Yes. I'm based in Middle Tennessee and serve businesses nationwide. For companies outside the area, we can do the consultation remotely — same price, same guarantee.</p>
+    </div>
+  </section>
+
+  <!-- Credibility -->
+  <section class="credibility" aria-label="About">
+    <div class="section-label">Why Me</div>
+    <p class="credibility-text">I built an AI-native ERP from a blank repo. I founded a fleet services company where I lived this exact problem — too many tools, no unified data, gut-call decisions. I've been the operator who needs answers and the engineer who builds the systems. I just helped a company cut $200K in subscriptions and recover 1.5 FTE from busywork. I'm not here to sell you software. I'm here to show you what's possible with what you already have.</p>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta" aria-label="Get Started">
+    <h2>What could your business<br>look like in 90 days?</h2>
+    <p>$495. 90 minutes. Zero risk.</p>
+    <div class="hero-actions">
+      <a href="mailto:keaganluttrell7@gmail.com?subject=AI Consultation Request" class="btn btn-primary">Start a Conversation →</a>
+      <a href="mailto:keaganluttrell7@gmail.com" class="btn btn-secondary">keaganluttrell7@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Middle Tennessee · Serving businesses nationwide</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
